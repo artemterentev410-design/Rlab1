@@ -1,0 +1,119 @@
+body {
+    background: #f5f6fb;
+    color: #201d38;
+}
+.site-header {
+    background: #fff;
+    border-bottom: 1px solid #e6e5f0;
+}
+.container {
+    max-width: 1160px;
+}
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    color: #201d38;
+    font-size: 1.2rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: .6rem;
+    background: #4835a0;
+    color: #fff;
+}
+.btn-primary {
+    --bs-btn-bg: #4835a0;
+    --bs-btn-border-color: #4835a0;
+    --bs-btn-hover-bg: #3a2984;
+    --bs-btn-hover-border-color: #3a2984;
+    --bs-btn-active-bg: #342576;
+    --bs-btn-active-border-color: #342576;
+    --bs-btn-focus-shadow-rgb: 96, 73, 193;
+}
+.intro {
+    border-radius: 1.3rem;
+    background: radial-gradient(ellipse at 87% 120%, #7869d0, transparent 60%), #31266d;
+    color: #fff;
+}
+.intro p {
+    color: #f1eeff;
+    max-width: 36rem;
+}
+.order-card, .surface, .empty-state {
+    background: #fff;
+    border: 1px solid #e6e5f0;
+    border-radius: 1rem;
+}
+.order-card:hover {
+    border-color: #b7adf0;
+}
+.order-title a {
+    color: inherit;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.order-title a:hover, .order-title a:focus-visible {
+    text-decoration: underline;
+}
+.category, .skill {
+    display: inline-block;
+    font-size: .82rem;
+    font-weight: 600;
+    padding: .32rem .62rem;
+    border-radius: .45rem;
+}
+.category {
+    background: #ede8ff;
+    color: #432d92;
+}
+.skill {
+    background: #f1f1f7;
+    color: #47445b;
+}
+.summary {
+    border-top: 1px solid #e6e5f0;
+}
+.summary strong, .order-facts dd {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+.reading-width {
+    max-width: 780px;
+    margin-inline: auto;
+}
+.back-link {
+    color: #4835a0;
+}
+.form-label {
+    font-weight: 600;
+    font-size: 1rem;
+}
+.btn-check:checked + .btn {
+    color: #fff;
+    background: #4835a0;
+    border-color: #4835a0;
+}
+.order-facts {
+    margin-inline: 0;
+    background: #f5f4fb;
+    border-radius: .7rem;
+}
+.order-facts dt {
+    font-size: .88rem;
+    color: #56516f;
+}
+.order-facts dd {
+    margin-bottom: 0;
+}
+.description {
+    overflow-wrap: anywhere;
+}
+.multiline {
+    white-space: pre-wrap;
+}
